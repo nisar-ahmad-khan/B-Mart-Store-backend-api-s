@@ -326,7 +326,7 @@ GEM
       net-ssh (>= 2.8.0)
       ostruct
     stringio (3.2.0)
-    stripe (18.1.0)
+    stripe (18.3.1)
     thor (1.4.0)
     thruster (0.1.17)
     thruster (0.1.17-x86_64-linux)
